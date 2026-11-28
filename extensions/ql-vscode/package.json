@@ -2184,7 +2184,7 @@
     "d3-graphviz": {
       "@hpcc-js/wasm": "2.30.0"
     },
-    "@azure/identity": "^4.13.1",
+    "@azure/identity": "^4.14.1",
     "jest-runner-vscode": {
       "@vscode/test-electron": "^3.1.0"
     }
